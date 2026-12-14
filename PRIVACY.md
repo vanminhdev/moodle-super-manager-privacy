@@ -19,6 +19,7 @@ Khi giảng viên dùng một tính năng, tiện ích đọc (và khi được 
 - **Tác giả tiện ích không có máy chủ nào nhận dữ liệu.** Tiện ích không thu thập, không bán, không chia sẻ dữ liệu cho tác giả hay bên thứ ba, không dùng quảng cáo, công cụ phân tích hay theo dõi.
 - Cấu hình chuẩn đầu ra, điểm chấm chi tiết và dấu cấm thi / gian lận / vắng thi do giảng viên nhập được **lưu ngay trong khóa học trên LMS của trường** (trang ẩn với sinh viên).
 - Một số dữ liệu riêng của giảng viên (tùy chọn, ghi chú theo tính năng) được lưu thành một tệp trong **Tập tin riêng tư** của chính tài khoản LMS đó.
+- Để gợi ý khóa học nên mở, tiện ích ghi lại **các khóa học trên LMS mà giảng viên đã vào** (tên khóa, thời điểm) trên máy và trong tệp nói trên. Không ghi trang web nào khác.
 
 ### Dữ liệu lưu trên máy giảng viên
 Trạng thái bật/tắt tính năng, tab đang xem, bộ lọc đã chọn và bản nháp tạm được lưu bằng bộ nhớ của trình duyệt (`chrome.storage`, `localStorage`, `sessionStorage`). Để mở nhanh hơn, tiện ích còn lưu bản đệm của dữ liệu đã đọc (danh sách lớp, nhật ký quiz, lịch sử làm bài của sinh viên, thông báo và lịch công tác trên e-office), **tách riêng theo từng tài khoản đăng nhập**; bộ nhớ đệm lớn tự xóa sau tối đa 30 ngày và giới hạn 300 MB. Gỡ tiện ích hoặc xóa dữ liệu trình duyệt sẽ xóa các dữ liệu này. Tiện ích không lưu mật khẩu.
@@ -46,6 +47,7 @@ When an instructor uses a feature, the extension reads (and, when asked, writes)
 - **The extension's author operates no server that receives data.** The extension does not collect, sell or share data with the author or any third party, and uses no advertising, analytics or tracking.
 - CLO configuration, detailed marks and exam-ban / cheating / absence flags entered by the instructor are **stored inside the course on the university's LMS** (in a page hidden from students).
 - Some of the instructor's own data (preferences and per-feature notes) is stored as one file in the **private files** area of that LMS account.
+- To suggest which course to open, the extension records **the LMS courses the instructor has visited** (course name and time) on the device and in that file. No other web pages are recorded.
 
 ### Data stored on the instructor's device
 Feature switches, the selected tab, filters and temporary drafts are kept in browser storage (`chrome.storage`, `localStorage`, `sessionStorage`). To load faster, the extension also caches data it has read (class lists, quiz logs, student attempt history, e-office notices and work calendar), **kept separate for each signed-in account**; the large cache expires after at most 30 days and is limited to 300 MB. Uninstalling the extension or clearing browser data removes it. The extension does not store passwords.
