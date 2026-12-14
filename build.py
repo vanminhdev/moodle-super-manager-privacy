@@ -7,7 +7,7 @@ import markdown
 root = pathlib.Path(__file__).parent
 text = (root / "PRIVACY.md").read_text(encoding="utf-8")
 body = markdown.markdown(text, extensions=["extra", "sane_lists", "toc"])
-title = "Privacy Policy — Moodle Super Manager"
+title = "Privacy Policy — HUCE Moodle Manager"
 
 page = f"""<!doctype html>
 <html lang="vi">
@@ -15,7 +15,7 @@ page = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="Chính sách quyền riêng tư / Privacy policy of the Moodle Super Manager browser extension.">
+<meta name="description" content="Chính sách quyền riêng tư / Privacy policy of the HUCE Moodle Manager browser extension.">
 <style>
   :root {{ --fg:#1d2125; --muted:#5f6b76; --bg:#ffffff; --accent:#0f6cbf; --line:#dee2e6; --code:#f1f3f5; }}
   @media (prefers-color-scheme: dark) {{ :root {{ --fg:#e6e9ec; --muted:#9aa5b1; --bg:#14181c; --accent:#6db3f2; --line:#2c333a; --code:#1e252b; }} }}

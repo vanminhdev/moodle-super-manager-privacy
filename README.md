@@ -1,6 +1,6 @@
-# Moodle Super Manager — Privacy Policy
+# HUCE Moodle Manager — Privacy Policy
 
-Trang chính sách quyền riêng tư của tiện ích trình duyệt **Moodle Super Manager** / Privacy policy page of the **Moodle Super Manager** browser extension.
+Trang chính sách quyền riêng tư của tiện ích trình duyệt **HUCE Moodle Manager** / Privacy policy page of the **HUCE Moodle Manager** browser extension.
 
 - Trang công khai / Public page: https://vanminhdev.github.io/moodle-super-manager-privacy/
 - Nội dung gốc / Source: [`PRIVACY.md`](PRIVACY.md)
